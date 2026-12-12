@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "maceshock",
+  "version": "${version}",
+  "name": "MaceShock",
+  "description": "Wavy shockwave rings on mace smash, with in-game settings.",
+  "authors": ["you"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["maceshock.MaceShockClient"],
+    "modmenu": ["maceshock.MaceShockModMenu"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "fabric-api": "*",
+    "minecraft": "~1.21.11",
+    "java": ">=21"
+  }
+}
